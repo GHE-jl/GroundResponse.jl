@@ -77,7 +77,7 @@ Gs = gmatrix(t, rb, xy, m, 8)               # nt × 72 × 72, 8 segments per bor
 `Gs[k, p, q]` is the mean response over segment `p` to a unit flux on segment `q`, with the
 segments ordered borehole-major (`p = (borehole − 1)⋅nseg + segment`). This is the array of the
 BC-III and BC-IV superpositions of GroundHeatExchanger.jl, where the number of segments is the
-`nseg` keyword of `bc_III`, `bc_IV` and `ground_response`.
+`nseg` keyword of `bc_III`, `bc_IV` and `gfunction`.
 
 ## 6. Adding groundwater flow
 

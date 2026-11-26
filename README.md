@@ -122,7 +122,7 @@ G = gmatrix(t, rb, xy, m_mfls)
 ## Spatial Superposition
 
 The borefield g-function under the boundary conditions BC-I to BC-IV (`bc_I`, `bc_II`, `bc_III`,
-`bc_IV`), the high-level `ground_response` and the time sub-sampling they need are in
+`bc_IV`), the high-level `gfunction` and the time sub-sampling they need are in
 [GroundHeatExchanger.jl](https://github.com/GHE-jl/GroundHeatExchanger.jl) since GroundResponse 3.0.
 They consume the arrays of `gmatrix`.
 
@@ -159,7 +159,7 @@ and how many borehole pairs share each — you can derive it directly from `r` a
 
 Subtype `AbstractGroundModel` and add a single `gmatrix` method returning the pairwise
 `nt × nb × nb` response array. The spatial superposition of GroundHeatExchanger.jl (`bc_I`,
-`bc_II` and `ground_response`) then works automatically:
+`bc_II` and `gfunction`) then works automatically:
 
 ```julia
 struct MyModel <: AbstractGroundModel

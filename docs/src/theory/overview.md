@@ -117,7 +117,7 @@ changes only the model object, not the call.
 
 The spatial superposition of these arrays into the borefield g-function under the boundary
 conditions BC-I to BC-IV, with the time sub-sampling it needs, is done by
-[GroundHeatExchanger.jl](https://github.com/GHE-jl/GroundHeatExchanger.jl) (`ground_response`,
+[GroundHeatExchanger.jl](https://github.com/GHE-jl/GroundHeatExchanger.jl) (`gfunction`,
 `bc_I` to `bc_IV`). This package only provide the calculation of analytical models, not the full borefield g-function.
 
 ## Extending with custom models

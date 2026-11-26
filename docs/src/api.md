@@ -28,7 +28,7 @@ Modules = [GroundResponse]
 - [`gmatrix`](@ref) — pairwise response array of a borefield, per borehole or per segment
 
 The spatial superposition of these arrays under BC-I to BC-IV (`bc_I`, `bc_II`, `bc_III`, `bc_IV`
-and `ground_response`) is in
+and `gfunction`) is in
 [GroundHeatExchanger.jl](https://github.com/GHE-jl/GroundHeatExchanger.jl).
 
 ### Borefield layouts

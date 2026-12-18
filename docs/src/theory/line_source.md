@@ -12,7 +12,7 @@ distance from the source (taken as the borehole radius ``r_b`` for the self-resp
 ## Infinite line source (ILS)
 
 The simplest model treats the borehole as an infinitely long line of zero radius. The temperature
-response is the classical exponential-integral solution (Ingersol, 1948):
+response is the classical exponential-integral solution (Ingersoll, 1948):
 
 ```math
 g_{\text{ILS}}(r, t) = \frac{1}{4\pi k_s} E_1\!\left(\frac{r^2}{4\alpha t}\right),

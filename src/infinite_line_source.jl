@@ -3,7 +3,7 @@ using SpecialFunctions: expinti
 """
     ils(t, r, ks, Cs)
 
-Compute the infinite line source (ILS) model based on Ingersol (1948). The output is a g-function
+Compute the infinite line source (ILS) model based on Ingersoll (1948). The output is a g-function
 that requires a heat load per unit of borehole length [W/m] to provide the borehole wall
 temperature.
 # Arguments
@@ -19,7 +19,7 @@ temperature.
 # Output
     - `g`: A g-function corresponding to the borehole wall temperature of the borehole [°Cm/W]
 # Reference
-    - Ingersol, L. R. (1948). Theory of the ground pipe heat source for the heat pump.
+    - Ingersoll, L. R. (1948). Theory of the ground pipe heat source for the heat pump.
         ASHVE Journal Section, Heating, Piping and Air Conditioning.
 """
 function ils(t::Real, r::Real, ks::Real, Cs::Real)
@@ -91,7 +91,7 @@ end
 """
     _ils(t, r, ks, Cs)
 
-Kernel function for the infinite line source model based on Ingersol (1954). The response function 
+Kernel function for the infinite line source model based on Ingersoll (1954). The response function 
 is based on an impulse of 1 W/m.
 """
 @inline function _ils(t::T, r::T, ks::T, Cs::T) where {T<:AbstractFloat}

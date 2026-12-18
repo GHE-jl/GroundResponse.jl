@@ -4,7 +4,7 @@ The models implemented in this package are drawn from the following sources.
 
 ## Ground thermal response models
 
-- **Ingersol, L. R.** (1948). Theory of the ground pipe heat source for the heat pump.
+- **Ingersoll, L. R.** (1948). Theory of the ground pipe heat source for the heat pump.
   *ASHVE Journal Section, Heating, Piping and Air Conditioning.*
   The infinite line source (ILS) — the exponential-integral solution used by [`ils`](@ref).
 

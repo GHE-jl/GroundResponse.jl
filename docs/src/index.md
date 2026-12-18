@@ -1,5 +1,7 @@
 # GroundResponse.jl
 
+These docs follow the latest release on main.
+
 *Analytical ground thermal response functions (g-functions) for boreholes and borehole fields, in pure Julia.*
 
 `GroundResponse.jl` evaluates the **ground thermal response**, or *g*-function, that links a heat
@@ -113,14 +115,8 @@ G = gmatrix(t, rb, xy, m)                   # nt × 9 × 9
 
 ## Ecosystem
 
-`GroundResponse.jl` is the transient-ground layer of a three-package geothermal stack:
-
-| Package | Role |
-|---|---|
-| **BoreholeResistance.jl** | Water properties + borehole thermal resistances (inside the borehole). |
-| **GroundResponse.jl** | Ground *g*-function models and borefield response arrays (this package). |
-| **GroundHeatExchanger.jl** | Spatial superposition and simulation orchestration; depends on and re-exports both. |
-
-Calling `using GroundHeatExchanger` re-exports every model and borefield function documented
-here, and adds the borefield g-functions under BC-I to BC-IV, temporal superposition and
-fluid-temperature routines on top.
+`GroundResponse.jl` is the *outside-the-borehole* layer of the GHE.jl ecosystem.
+`GroundHeatExchanger.jl` re-exports every model and borefield function documented here and adds
+the spatial and temporal superposition and fluid-temperature routines on top, and the sizing,
+thermal response test and heat pump design packages build on it. See the
+[GHE.jl documentation hub](https://GHE-jl.github.io/GHE.jl-docs/) for the full package map.

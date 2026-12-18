@@ -9,7 +9,7 @@ using LinearAlgebra
 include("model_response.jl")
 
 # Ground response kernels
-include("infinite_line_source.jl")          # ils  — Ingersol (1948)
+include("infinite_line_source.jl")          # ils  — Ingersoll (1948)
 include("infinite_cylindrical_source.jl")   # ics  — Carslaw & Jaeger (1959)
 include("finite_line_source.jl")            # fls  — Claesson & Javed (2011)
 include("moving_infinite_line_source.jl")   # mils — Pasquier & Lamarche (2022)

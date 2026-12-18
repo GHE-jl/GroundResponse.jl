@@ -14,7 +14,7 @@ superposition of the responses is done by GroundHeatExchanger.jl.
 abstract type AbstractGroundModel end
 
 """
-Infinite line source (Ingersol, 1948).
+Infinite line source (Ingersoll, 1948).
 Parameters `ks` [W/mK], `Cs` [J/m³K].
 """
 struct ILSModel <: AbstractGroundModel

@@ -79,7 +79,7 @@ for (k, (title, gmap)) in enumerate(zip(panel_titles, maps))
 
     # Groundwater flow direction arrow (downstream panels only)
     if k > 1
-        arrows!(ax, [25.0], [-20.0], [8.0], [0.0], color = :white, linewidth = 2, arrowsize = 10)
+        arrows2d!(ax, [25.0], [-20.0], [8.0], [0.0], color = :white, shaftwidth = 2, tipwidth = 10, tiplength = 10)
         text!(ax, 23.5, -17.5, text = "vD", color = :white, fontsize = 11)
     end
 

@@ -39,4 +39,5 @@ makedocs(;
 deploydocs(;
     repo = "github.com/GHE-jl/GroundResponse.jl",
     devbranch = "main",
+    versions = nothing,
 )
